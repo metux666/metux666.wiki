@@ -1,0 +1,3 @@
+Welcome to the metux666 wiki!
+
+Test in AsciiDoc
